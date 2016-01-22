@@ -1,0 +1,1 @@
+This Website Tester was created as an internship assignment for dotsolutions in the period of 7th September 2015 until the 29th of January 2016. dotsolution is a small Dutch company and therefore the main language for this application is Dutch.
